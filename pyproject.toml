@@ -1,0 +1,4 @@
+[project]
+name = "rulal"
+version = "0.1.0"
+description = "rulal - key quote for TOML files, in Python"
